@@ -1,5 +1,7 @@
 # langchain-ictpbx
 
+**Developed by [ICT Innovations](https://ictinnovations.com/?utm_source=github&utm_medium=referral&utm_campaign=oss&utm_content=langchain-ictpbx)** · [All our open source projects](https://ictinnovations.com/projects/?utm_source=github&utm_medium=referral&utm_campaign=oss&utm_content=langchain-ictpbx)
+
 LangChain tools for querying an [ICTPBX](https://ictpbx.com) server — the multi-tenant,
 white-label IP-PBX built on the ICTCore framework. Let an agent read your PBX state:
 extensions, DID numbers, SIP trunks, tenants and live PBX statistics.
